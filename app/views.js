@@ -60,6 +60,7 @@ export function filters(state, categories, stores) {
     <option value="price"${state.sort === 'price' ? ' selected' : ''}>Lowest price</option>
     <option value="saving"${state.sort === 'saving' ? ' selected' : ''}>Biggest saving ($)</option>
   </select></label>
+  <button type="button" id="clear" class="clear">Clear filters</button>
 </form>`;
 }
 

@@ -82,6 +82,15 @@ function renderList(state) {
   };
   form.addEventListener('input', sync);
   form.addEventListener('submit', (e) => e.preventDefault());
+  form.querySelector('#clear').addEventListener('click', () => {
+    state.q = '';
+    state.category = '';
+    state.store = '';
+    state.mind = '';
+    state.sort = 'discount';
+    writeHash(state);
+    renderList(state);
+  });
 }
 
 function render() {
